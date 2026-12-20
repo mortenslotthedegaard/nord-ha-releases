@@ -1,6 +1,6 @@
 name: Nord Dashboard
 slug: nord
-version: "0.2.3"
+version: "0.2.4"
 description: Nord-demo med separat, skrivebeskyttet HA-status via Ingress
 arch:
   - amd64
@@ -16,7 +16,9 @@ panel_admin: false
 homeassistant_api: true
 options:
   entities: []
+  model_editor_user: ""
 schema:
+  model_editor_user: str
   entities:
     - str
 image: "ghcr.io/mortenslotthedegaard/nord-dashboard"

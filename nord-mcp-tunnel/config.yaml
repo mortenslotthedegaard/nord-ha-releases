@@ -1,6 +1,6 @@
 name: NORD MCP Tunnel
 slug: nord_mcp_tunnel
-version: "0.1.0"
+version: "0.1.1"
 description: Privat OpenAI Secure MCP Tunnel til Home Assistants officielle MCP-server
 arch:
   - amd64

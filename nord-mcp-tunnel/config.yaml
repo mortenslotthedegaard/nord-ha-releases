@@ -1,6 +1,6 @@
 name: NORD MCP Tunnel
 slug: nord_mcp_tunnel
-version: "0.1.1"
+version: "0.1.2"
 description: Privat OpenAI Secure MCP Tunnel til Home Assistants officielle MCP-server
 arch:
   - amd64
@@ -12,8 +12,10 @@ options:
   tunnel_id: ""
   runtime_api_key: ""
   mcp_server_url: "http://homeassistant:8123/api/mcp"
+  harpoon_allow_plaintext_http: false
 schema:
   tunnel_id: str
   runtime_api_key: password
   mcp_server_url: url
+  harpoon_allow_plaintext_http: bool
 image: "ghcr.io/mortenslotthedegaard/nord-mcp-tunnel"

@@ -1,6 +1,6 @@
 name: Nord Dashboard
 slug: nord
-version: "0.3.1"
+version: "0.3.2"
 description: Nord-demo med separat, skrivebeskyttet HA-status via Ingress
 arch:
   - amd64

@@ -1,6 +1,6 @@
 name: Nord Dashboard
 slug: nord
-version: "0.3.5"
+version: "0.3.6"
 description: Nord-demo med separat, skrivebeskyttet HA-status via Ingress
 arch:
   - amd64
@@ -20,10 +20,12 @@ options:
   model_editor_user: ""
   camera_config: ""
   dashboard_config: ""
+  floorplan_path: "/nord-plantegning/hjem"
 schema:
   model_editor_user: str
   camera_config: str
   dashboard_config: str
+  floorplan_path: str
   entities:
     - str
   heating_entities:
